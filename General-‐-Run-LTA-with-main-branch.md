@@ -50,9 +50,9 @@ This project performs lipidomics data analysis using Principal Component Analysi
 
 ### Running the Analysis
 
-1. **Prepare your data:**
+1. **Download run.py:**
 
-    Ensure your lipidomics data is in the file `output/switch_lipid_classes.csv`.
+    Download run.py from [here](https://github.com/Selok/lta/wiki/run.py-%E2%80%90-for-master) and put it under your current directory.
 
 2. **Run the analysis:**
 
