@@ -39,7 +39,7 @@ This project performs lipidomics data analysis using Principal Component Analysi
     - On Windows:
 
         ```sh
-        .\venv\Scripts\activate
+        .\venv\Scripts\activate.bat
         ```
 
     - On macOS and Linux:
