@@ -16,7 +16,6 @@ This project performs lipidomics data analysis using Principal Component Analysi
     ```sh
     git clone https://github.com/Selok/lta.git
     cd lta
-    git checkout feat/cluster-pattern-analysis-module
     ```
 
 2. **Create a virtual environment:**
