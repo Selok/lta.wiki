@@ -51,8 +51,8 @@ This project performs lipidomics data analysis using Principal Component Analysi
 4. **Install the required packages:**
 
     ```sh
-    pip install chardet
-    pip install poetry
+    pip[version] install chardet
+    pip[version] install poetry
     # if poetry install fail, run following command
     poetry install
     ```
