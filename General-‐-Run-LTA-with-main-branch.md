@@ -58,12 +58,17 @@ This project performs lipidomics data analysis using Principal Component Analysi
 
 ### Running the Analysis
 
-1. **Download run.py:**
+1. **Create run.py:**
 
-    Download run.py from [here](https://github.com/Selok/lta/wiki/run.py-%E2%80%90-for-master) and put it under your current directory.
+    create file named run.py inside your "lta" folder and put following in it.
+    ```python
+    from lta.cli import main
+
+    if name=="main": main()
+    ```
 
 2. **Run the analysis:**
 
     ```sh
-    python run.py
+    python[version] run.py
     ```
