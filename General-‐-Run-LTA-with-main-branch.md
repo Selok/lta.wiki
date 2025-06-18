@@ -53,7 +53,6 @@ This project performs lipidomics data analysis using Principal Component Analysi
     ```sh
     pip[version] install chardet
     pip[version] install poetry
-    # if poetry install fail, run following command
     poetry install
     ```
 
