@@ -13,14 +13,15 @@ This project performs lipidomics data analysis using Principal Component Analysi
 
 1. **Clone the repository:**
 
-    if you have git installed use following command
+   If you do **NOT** have git installed or you don't know what is it, please download the lta from [here](https://github.com/Selok/lta.git)
+   And unzip the downloaded package. And open shell / command prompt and go to the unzipped package folder.
+
+   otherwise use following command:
     ```sh
     git clone https://github.com/Selok/lta.git
     cd lta
     ```
    
-    otherwise, please download the lta source code from [here](https://github.com/Selok/lta.git)
-
 2. **Create a virtual environment:**
 
     ```sh
